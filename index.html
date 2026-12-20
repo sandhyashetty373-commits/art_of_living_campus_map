@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Scan2Solve - Visitor Assistance</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Scan2Solve</h1>
+        <p>Art of Living Visitor Assistance</p>
+    </header>
+
+    <main>
+
+        <section class="welcome">
+            <h2>Welcome, Visitor!</h2>
+            <p>We are here to make your visit easier.</p>
+        </section>
+
+        <section class="navigation">
+
+            <h2>Find Your Location</h2>
+
+            <label for="location">Your Current Location</label>
+
+            <select id="location">
+                <option value="Main Entrance">Main Entrance</option>
+                <option value="Reception">Reception</option>
+                <option value="Dining Area">Dining Area</option>
+                <option value="Vishalakshi Mantap">Vishalakshi Mantap</option>
+            </select>
+
+            <label for="destination">Where do you want to go?</label>
+
+            <select id="destination">
+                <option value="">Select Destination</option>
+                <option value="Vishalakshi Mantap">Vishalakshi Mantap</option>
+                <option value="Reception">Reception</option>
+                <option value="Dining Area">Dining Area</option>
+                <option value="Clinic">Clinic</option>
+                <option value="Accommodation">Accommodation</option>
+            </select>
+
+            <button onclick="findPlace()">Find Location</button>
+
+            <div id="result"></div>
+
+        </section>
+<section class="campus-map">
+    <h2>Art of Living Campus Map</h2>
+    <img src="campus_map.jpeg"
+     alt="Art of Living campus map"
+     style="width:100%; max-width:1000px; height:auto; display:block;">
+</section>
+        <section class="assistance">
+
+            <h2>Need Assistance?</h2>
+
+            <p>Our campus volunteers can help you.</p>
+
+            <button onclick="showHelp()">Request Help</button>
+
+            <div id="help"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Scan2Solve | Visitor Support System</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
