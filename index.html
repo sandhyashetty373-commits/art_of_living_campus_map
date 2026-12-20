@@ -3,88 +3,86 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Scan2Solve - Visitor Assistance</title>
-
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <header>
-        <h1>Scan2Solve</h1>
-        <p>Art of Living Visitor Assistance</p>
-    </header>
+<header>
+    <h1>Scan2Solve</h1>
+    <p>Art of Living Visitor Assistance</p>
+</header>
+<main>
 
-    <main>
+    <section class="welcome">
+        <h2>Welcome, Visitor!</h2>
+        <p>We are here to make your visit easier.</p>
+    </section>
 
-        <section class="welcome">
-            <h2>Welcome, Visitor!</h2>
-            <p>We are here to make your visit easier.</p>
-        </section>
+    <section class="navigation">
+        <h2>Campus Navigation</h2>
 
-        <section class="navigation">
+        <label for="location">Select Source</label>
+        <select id="location">
+            <option value="Main Entrance">Main Entrance</option>
+            <option value="Reception">Reception</option>
+            <option value="Dining Area">Dining Area</option>
+            <option value="Vishalakshi Mantap">Vishalakshi Mantap</option>
+        </select>
 
-            <h2>Find Your Location</h2>
+        <label for="destination">Select Destination</label>
+        <select id="destination">
+            <option value="">Select Destination</option>
+            <option value="Vishalakshi Mantap">Vishalakshi Mantap</option>
+            <option value="Reception">Reception</option>
+            <option value="Dining Area">Dining Area</option>
+            <option value="Clinic">Clinic</option>
+            <option value="Accommodation">Accommodation</option>
+        </select>
 
-            <label for="location">Your Current Location</label>
+        <button onclick="findPlace()">Show Route</button>
 
-            <select id="location">
-                <option value="Main Entrance">Main Entrance</option>
-                <option value="Reception">Reception</option>
-                <option value="Dining Area">Dining Area</option>
-                <option value="Vishalakshi Mantap">Vishalakshi Mantap</option>
-            </select>
+        <div id="result"></div>
+    </section>
 
-            <label for="destination">Where do you want to go?</label>
+    <section class="campus_map">
+        <h2>Art of Living Campus Map</h2>
 
-            <select id="destination">
-                <option value="">Select Destination</option>
-                <option value="Vishalakshi Mantap">Vishalakshi Mantap</option>
-                <option value="Reception">Reception</option>
-                <option value="Dining Area">Dining Area</option>
-                <option value="Clinic">Clinic</option>
-                <option value="Accommodation">Accommodation</option>
-            </select>
+        <div class="map-container">
+            <img src="campus_map.jpg"
+                 alt="Art of Living Campus Map">
 
-            <button onclick="findPlace()">Find Location</button>
+            <svg id="route-map"
+                 viewBox="0 0 1000 793"
+                 preserveAspectRatio="none">
+                <line id="route-line"/>
+                <g id="markers"></g>
+            </svg>
+        </div>
 
-            <div id="result"></div>
+        <div class="map-legend">
+            <span>🟢 Source</span>
+            <span>🔴 Destination</span>
+            <span>🟢 Route connection</span>
+        </div>
+    </section>
 
-        </section>
-<section class="campus_map">
-    <h2>Art of Living Campus Map</h2>
-    <img src="campus_map.jpg"
-     alt="Art of Living campus map"
-     style="width:100%; max-width:1000px; height:auto; display:block;">
-</section>
-        <section class="assistance">
+    <section class="assistance">
+        <h2>Need Assistance?</h2>
+        <p>Our campus volunteers can help you.</p>
+        <button onclick="showHelp()">Request Help</button>
+        <div id="help"></div>
+    </section>
 
-            <h2>Need Assistance?</h2>
+</main>
 
-            <p>Our campus volunteers can help you.</p>
+<footer>
+    <p>Scan2Solve | Visitor Support System</p>
+</footer>
 
-            <button onclick="showHelp()">Request Help</button>
-
-            <div id="help"></div>
-
-        </section>
-
-    </main>
-
-    <footer>
-        <p>Scan2Solve | Visitor Support System</p>
-    </footer>
-
-    <script src="script.js"></script>
-    <div class="help-section">
-  <h2>Need Help?</h2>
-  <p>Contact our campus volunteer for assistance.</p>
-  <p>Volunteer Number: +91 8217223968</p>
-  <a href="tel:+918217223968>
-    Call Volunteer
-  </a>
-</div>
+<script src="script.js"></script>
 
 </body>
 </html>
+     
+
