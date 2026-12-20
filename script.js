@@ -31,9 +31,13 @@ function findPlace() {
     const target = locations[destination];
 
     line.setAttribute("x1", source.x);
-    line.setAttribute("y1", source.y);
-    line.setAttribute("x2", target.x);
-    line.setAttribute("y2", target.y);
+line.setAttribute("y1", source.y);
+line.setAttribute("x2", target.x);
+line.setAttribute("y2", target.y);
+
+line.style.stroke = "red";
+line.style.strokeWidth = "10";
+line.style.opacity = "1";
 
     markers.innerHTML = `
         <circle cx="${source.x}" cy="${source.y}"
