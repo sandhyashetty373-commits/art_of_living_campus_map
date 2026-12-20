@@ -103,12 +103,13 @@ button:hover {
     pointer-events: none;
     overflow: visible;
 }
-
 #route-line {
-    stroke: red;
-    stroke-width: 8;
-    stroke-linecap: round;
-}
+    stroke: #ff0000 !important;
+    stroke-width: 10 !important;
+    stroke-dasharray: none !important;
+    fill: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
 }
 
 .marker {
