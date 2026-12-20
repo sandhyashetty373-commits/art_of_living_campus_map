@@ -35,7 +35,7 @@ line.setAttribute("y1", source.y);
 line.setAttribute("x2", target.x);
 line.setAttribute("y2", target.y);
 
-line.style.stroke = "red";
+line.style.stroke = "#16a34a";
 line.style.strokeWidth = "10";
 line.style.opacity = "1";
 
