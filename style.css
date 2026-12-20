@@ -104,12 +104,12 @@ button:hover {
     overflow: visible;
 }
 #route-line {
-    stroke: #ff0000 !important;
-    stroke-width: 10 !important;
-    stroke-dasharray: none !important;
-    fill: none !important;
-    opacity: 1 !important;
-    visibility: visible !important;
+    stroke: #16a34a !important;
+    stroke-width: 8 !important;
+    stroke-dasharray: 12 5;
+    stroke-linecap: round;
+    fill: none;
+    opacity: 1;
 }
 
 .marker {
