@@ -84,6 +84,8 @@ button:hover {
 .map-container {
     position: relative;
     width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
     line-height: 0;
 }
 
@@ -91,6 +93,7 @@ button:hover {
     width: 100%;
     height: auto;
     display: block;
+}
 }
 
 #route-map {
